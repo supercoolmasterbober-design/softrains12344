@@ -1,0 +1,7 @@
+{
+  "message.softrains.arrive": "California. January 1st, 2027. The city is silent.",
+  "message.softrains.no_dimension": "The dimension is not loaded. Rejoin the world.",
+  "biome.softrains.dead_city": "Dead City",
+  "item.softrains.rad_pill": "Anti-rad pills",
+  "message.softrains.dose": "☢ Radiation dose: %s%%"
+}

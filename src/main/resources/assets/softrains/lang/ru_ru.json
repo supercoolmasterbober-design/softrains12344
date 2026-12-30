@@ -1,0 +1,7 @@
+{
+  "message.softrains.arrive": "Калифорния. 1 января 2027 года. Город молчит.",
+  "message.softrains.no_dimension": "Измерение не загружено. Перезайдите в мир.",
+  "biome.softrains.dead_city": "Мёртвый город",
+  "item.softrains.rad_pill": "Антирадин",
+  "message.softrains.dose": "☢ Доза радиации: %s%%"
+}

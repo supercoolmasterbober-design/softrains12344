@@ -1,0 +1,18 @@
+{
+  "type": "softrains:california",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "softrains:dead_city",
+      "lakes": false,
+      "features": true,
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:stone", "height": 59 },
+        { "block": "minecraft:dirt", "height": 3 },
+        { "block": "minecraft:coarse_dirt", "height": 1 }
+      ]
+    }
+  }
+}
